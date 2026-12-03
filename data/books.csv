@@ -1,0 +1,501 @@
+book_id,title,author_id,category_id,publication_year,isbn
+1,Focus,45,5,2013,978-1-17-024192-9
+2,The Conscience of a Liberal,118,8,2007,978-0-91-676934-5
+3,Half Girlfriend,40,1,2014,978-81-18-67139-8
+4,Angels & Demons,44,11,2000,978-0-16-115542-9
+5,Think Like a Freak,153,4,2014,978-0-49-496987-8
+6,A Distant Mirror,25,2,1978,978-0-229-60481-4
+7,Glimpses of World History,82,2,1934,978-81-88-74678-1
+8,The White Tiger,18,1,2008,978-0-36-971359-9
+9,The Power of Geography,160,17,2021,978-0-226-69282-1
+10,Beyond Good and Evil,63,3,1886,978-1-85-369965-8
+11,The Subjection of Women,89,21,1869,978-0-43-610230-1
+12,Brief Answers to the Big Questions,151,6,2018,978-0-949-49277-7
+13,The Tyranny of Merit,106,8,2020,978-0-634-53137-8
+14,Gone Girl,68,11,2012,978-1-50-963840-6
+15,Homage to Catalonia,67,2,1938,978-1-264-44382-6
+16,The Grapes of Wrath,88,1,1939,978-0-64-902588-6
+17,The Practice of Management,121,19,1954,978-0-612-89468-6
+18,Gaban,124,1,1931,978-81-46-31680-3
+19,A Promised Land,24,7,2020,978-1-051-12863-9
+20,The Myth of Sisyphus,9,3,1942,978-0-318-97313-5
+21,The Guns of August,25,2,1962,978-0-47-611391-6
+22,A Thousand Splendid Suns,93,1,2007,978-0-916-88939-5
+23,Family Matters,139,1,2002,978-1-84-684002-9
+24,The Happiness Hypothesis,90,5,2006,978-0-41-506762-1
+25,The Innovators,164,10,2014,978-0-45-778606-1
+26,The Shallows,114,10,2010,978-0-951-27873-4
+27,And the Mountains Echoed,93,1,2013,978-0-80-863546-8
+28,The Origins of Totalitarianism,70,8,1951,978-0-472-74170-0
+29,Operating System Concepts,4,10,1983,978-1-09-451953-1
+30,How to Win Friends and Influence People,42,9,1936,978-1-020-10401-5
+31,Interpreter of Maladies,84,1,1999,978-0-832-22728-8
+32,The Moonstone,166,11,1868,978-0-478-45985-2
+33,Joseph Anton,143,7,2012,978-0-25-185899-5
+34,India 2020,1,4,1998,978-0-14-692649-5
+35,Authentic Happiness,103,5,2002,978-0-00-028895-0
+36,The Conquest of Happiness,27,9,1930,978-0-37-873610-7
+37,The Death of Ivan Ilyich,95,1,1886,978-0-139-88026-1
+38,The End of History and the Last Man,58,8,1992,978-0-41-674471-2
+39,Bad Samaritans,69,4,2007,978-0-56-712275-9
+40,Diplomacy,72,8,1994,978-1-35-659784-0
+41,The Glass Palace,14,1,2000,978-0-27-600069-0
+42,Everything Is F*cked,100,9,2019,978-0-423-82889-4
+43,The Fall,9,1,1956,978-0-659-23026-3
+44,Delhi,94,1,1990,978-81-47-55559-1
+45,The Global Soul,122,12,2000,978-0-309-67301-3
+46,The Communist Manifesto,92,8,1848,978-0-884-50792-5
+47,An Era of Darkness,145,2,2016,978-81-14-94566-0
+48,The Gifts of Imperfection,30,9,2010,978-0-79-936494-1
+49,Haroun and the Sea of Stories,143,1,1990,978-1-580-97144-7
+50,Benjamin Franklin: An American Life,164,7,2003,978-1-31-146425-5
+51,"Thinking, Fast and Slow",46,5,2011,978-0-89-589817-3
+52,On the Shortness of Life,144,3,1997,978-0-892-03483-3
+53,The Unquiet Woods,130,18,1989,978-81-08-12500-9
+54,Pride and Prejudice,80,1,1813,978-0-32-087945-6
+55,From Heaven Lake,161,12,1983,978-0-92-035075-1
+56,Phaedo,123,3,1993,978-1-277-09647-7
+57,One Hundred Years of Solitude,65,1,1967,978-1-82-073417-7
+58,Notes from Underground,64,1,1864,978-0-05-418875-6
+59,The Big Short,105,4,2010,978-0-818-33216-6
+60,King Lear,169,15,1608,978-1-38-274435-5
+61,The Story of My Experiments with Truth,96,7,1927,978-81-06-70662-0
+62,The Satanic Verses,143,1,1988,978-0-61-429642-6
+63,21 Lessons for the 21st Century,171,2,2018,978-1-311-92361-5
+64,Kicking Away the Ladder,69,4,2002,978-1-121-16012-5
+65,The Sun Also Rises,57,1,1926,978-1-521-97838-2
+66,Such a Long Journey,139,1,1991,978-0-54-577637-0
+67,Two Leaves and a Bud,110,1,1937,978-93-43-81506-9
+68,A Walk in the Woods,28,12,1998,978-1-717-54830-6
+69,Steve Jobs,164,7,2011,978-1-29-101083-1
+70,Modern India,29,2,1971,978-0-820-16500-4
+71,Homo Deus,171,2,2015,978-0-994-64377-3
+72,Harry Potter and the Chamber of Secrets,76,14,1998,978-1-60-272110-4
+73,Development as Freedom,12,4,1999,978-1-55-471796-5
+74,How to Create a Mind,132,10,2012,978-1-02-654312-2
+75,Why I Am a Hindu,145,16,2018,978-93-56-41460-0
+76,The Plague,9,1,1947,978-1-315-44796-4
+77,The God of Small Things,21,1,1997,978-1-117-23390-1
+78,The God Delusion,133,16,2006,978-1-77-672232-7
+79,Rangbhumi,124,1,1925,978-93-93-22911-3
+80,Nirmala,124,1,1927,978-93-03-40978-9
+81,Predictably Irrational,43,5,2008,978-0-93-176433-2
+82,Tools of Titans,159,9,2016,978-0-809-38598-0
+83,War and Peace,95,1,1869,978-0-402-43776-5
+84,Learning SQL,8,10,2005,978-1-54-243383-9
+85,Great Expectations,39,1,1861,978-0-916-48187-2
+86,Physics of the Impossible,109,6,2008,978-1-75-473560-8
+87,The Immortals of Meluha,13,14,2010,978-81-61-23497-7
+88,Fermat's Last Theorem,149,20,1997,978-1-694-90563-5
+89,Ghost Train to the Eastern Star,119,12,2008,978-0-796-16312-7
+90,The Company of Women,94,1,1999,978-93-49-08602-9
+91,The Unix Programming Environment,32,10,1984,978-0-19-857704-1
+92,Eleven Minutes,120,1,2003,978-1-283-03980-2
+93,Age of Anger,117,8,2017,978-1-38-166652-8
+94,"A History of India, Volume 1",140,2,1966,978-81-06-40702-2
+95,The Economic Consequences of the Peace,87,4,1919,978-1-51-199287-9
+96,The Lowland,84,1,2013,978-0-634-85664-8
+97,Poor Economics,2,4,2011,978-0-079-03074-0
+98,Of Mice and Men,88,1,1937,978-0-677-92206-5
+99,World Order,72,8,2014,978-0-690-31898-2
+100,The Third Chimpanzee,81,6,1991,978-0-616-18967-2
+101,Dollar Bahu,156,1,2007,978-81-62-31321-3
+102,Management,121,19,1973,978-0-51-351502-4
+103,The Woman in White,166,11,1859,978-0-017-03439-7
+104,The Blind Watchmaker,133,6,1986,978-1-82-789140-8
+105,Rich Dad Poor Dad,137,9,1997,978-1-814-47754-7
+106,I Know Why the Caged Bird Sings,104,7,1969,978-0-58-804367-5
+107,Sams Teach Yourself SQL in 10 Minutes,26,10,1999,978-0-357-90707-8
+108,Home in the World,12,7,2021,978-1-314-37617-3
+109,The Tipping Point,98,5,2000,978-0-331-27568-1
+110,An Equal Music,161,1,1999,978-0-13-905552-2
+111,Emma,80,1,1815,978-0-175-09331-1
+112,Wings of Fire,1,7,1999,978-0-682-88244-6
+113,The Ministry of Utmost Happiness,21,1,2017,978-1-732-40696-4
+114,The Idea of Justice,12,3,2009,978-0-487-96727-0
+115,The Upside of Irrationality,43,5,2010,978-0-791-77648-3
+116,David and Goliath,98,5,2013,978-0-451-90540-6
+117,The Better Angels of Our Nature,154,2,2011,978-0-032-33764-0
+118,The Universe in a Nutshell,151,6,2001,978-0-55-037313-7
+119,Discipline and Punish,107,3,1975,978-1-13-385806-5
+120,Silas Marner,66,1,1861,978-1-630-10103-9
+121,The Elegant Universe,31,6,1999,978-0-809-64578-7
+122,Awakenings,116,6,1973,978-0-886-25211-3
+123,Power and Progress,47,4,2023,978-1-94-383861-5
+124,What Money Can't Buy,106,4,2012,978-1-44-968656-7
+125,Jugalbandi,163,8,2020,978-1-53-552424-7
+126,A Short History of Nearly Everything,28,6,2003,978-0-869-52030-7
+127,The Architecture of Happiness,7,22,2006,978-0-58-275977-0
+128,Turning Points,1,7,2012,978-81-70-38842-5
+129,The Rebel,9,3,1951,978-0-49-198244-3
+130,Video Night in Kathmandu,122,12,1988,978-1-76-750298-3
+131,Middlemarch,66,1,1871,978-0-256-97713-4
+132,India After Gandhi,130,2,2007,978-81-77-72772-2
+133,Civilization and Its Discontents,147,5,1930,978-0-491-28926-9
+134,And Then There Were None,5,11,1939,978-0-401-09124-1
+135,The Fabric of the Cosmos,31,6,2004,978-1-60-297105-9
+136,Essays in Persuasion,87,4,1931,978-0-502-46295-7
+137,The Second World War,170,2,1948,978-1-474-15491-8
+138,Divided,160,17,2018,978-0-285-23582-3
+139,The Blue Umbrella,141,1,1980,978-1-13-182835-0
+140,Automate the Boring Stuff with Python,6,10,2015,978-1-610-19804-2
+141,Harry Potter and the Prisoner of Azkaban,76,14,1999,978-0-28-121866-0
+142,The Anarchy,168,2,2019,978-1-26-430476-9
+143,Fahrenheit 451,131,13,1953,978-0-39-037493-6
+144,What Do You Care What Other People Think?,134,7,1988,978-1-62-312588-2
+145,I Am Malala,97,7,2013,978-0-62-083389-9
+146,The Body,28,23,2019,978-0-234-10994-6
+147,A Suitable Boy,161,1,1993,978-0-847-15450-0
+148,Motivation and Personality,3,5,1954,978-0-69-274972-2
+149,Skin in the Game,111,4,2018,978-1-54-556772-2
+150,The Wind-Up Bird Chronicle,71,1,1994,978-1-80-118194-5
+151,The Battle of Belonging,145,8,2020,978-81-55-40046-3
+152,The Narrow Corridor,47,8,2019,978-0-399-78708-9
+153,Gandhi: The Years That Changed the World,130,7,2018,978-0-040-68467-5
+154,Modern Man in Search of a Soul,35,5,1933,978-1-560-37746-7
+155,Dreams from My Father,24,7,1995,978-0-45-176366-2
+156,The C Programming Language,32,10,1978,978-0-05-352517-0
+157,Last Man in Tower,18,1,2011,978-0-956-27538-7
+158,Flash Boys,105,4,2014,978-0-178-96684-1
+159,The Old Patagonian Express,119,12,1979,978-0-57-055977-1
+160,Being Mortal,22,23,2014,978-0-943-75998-2
+161,Contact,36,13,1985,978-0-41-509401-6
+162,Gitanjali,126,15,1910,978-1-827-43398-1
+163,Mansfield Park,80,1,1814,978-1-457-63109-2
+164,2 States,40,1,2009,978-93-71-15763-6
+165,The Monk Who Sold His Ferrari,138,9,1997,978-1-995-66188-9
+166,The Romanovs,148,2,2016,978-1-536-76231-0
+167,Othello,169,15,1622,978-0-876-02610-6
+168,A Study in Scarlet,20,11,1887,978-0-138-44421-1
+169,River of Smoke,14,1,2011,978-1-030-32029-0
+170,The Past as Present,140,2,2014,978-93-09-83694-7
+171,In Praise of Idleness,27,3,1935,978-0-66-603435-9
+172,Swami and Friends,125,1,1935,978-81-04-20706-8
+173,The Twenty Years' Crisis,49,8,1939,978-0-967-80481-1
+174,Macbeth,169,15,1623,978-1-203-85024-1
+175,SuperFreakonomics,153,4,2009,978-0-437-20938-2
+176,The Adventures of Tom Sawyer,101,1,1876,978-0-67-636042-4
+177,The Fellowship of the Ring,77,14,1954,978-1-47-810717-0
+178,The Blank Slate,154,5,2002,978-0-71-585670-3
+179,The Great Railway Bazaar,119,12,1975,978-0-54-629933-5
+180,Liar's Poker,105,4,1989,978-0-27-172970-1
+181,The Code Book,149,20,1999,978-1-84-913099-8
+182,The Greatest Show on Earth,133,6,2009,978-1-848-90035-6
+183,Five Point Someone,40,1,2004,978-1-95-898275-4
+184,The Metamorphosis,60,1,1915,978-0-16-137093-8
+185,The Age of Revolution,54,2,1962,978-0-288-06228-0
+186,The Descent of Man,38,6,1871,978-0-65-696311-9
+187,Civilization: The West and the Rest,112,2,2011,978-1-135-41066-7
+188,The Buddha and His Dhamma,23,16,1957,978-81-17-44518-1
+189,The 7 Habits of Highly Effective People,152,9,1989,978-1-746-28303-2
+190,Ideas and Opinions,10,6,1954,978-1-58-599099-3
+191,David Copperfield,39,1,1850,978-1-291-19410-4
+192,Influence,136,5,1984,978-0-61-950632-2
+193,The Road to Wigan Pier,67,8,1937,978-0-79-530540-5
+194,Good to Great,85,19,2001,978-1-78-864597-3
+195,Anna Karenina,95,1,1878,978-0-93-500984-2
+196,The Birth of Tragedy,63,3,1872,978-0-31-740732-7
+197,Politics,19,8,1981,978-1-397-76437-9
+198,The Story of Art,50,22,1950,978-0-714-42165-0
+199,Who Were the Shudras?,23,2,1946,978-0-123-31979-1
+200,Sapiens,171,2,2011,978-0-169-41581-5
+201,Manufacturing Consent,115,8,1988,978-1-15-125842-7
+202,Train to Pakistan,94,1,1956,978-93-40-05610-6
+203,The Hungry Tide,14,1,2004,978-1-84-782584-1
+204,Coolie,110,1,1936,978-1-149-93091-5
+205,The Ascent of Money,112,4,2008,978-0-905-52556-3
+206,The Subtle Art of Not Giving a F*ck,100,9,2016,978-1-31-146220-6
+207,The Art of Loving,56,5,1956,978-0-018-97526-2
+208,Collapse,81,18,2005,978-0-29-777661-1
+209,Political Order and Political Decay,58,8,2014,978-1-260-94769-4
+210,In Custody,17,1,1984,978-1-14-318816-9
+211,Nineteen Eighty-Four,67,1,1949,978-0-761-29013-1
+212,We Should All Be Feminists,41,21,2014,978-0-40-777797-2
+213,The Stranger,9,1,1942,978-0-76-271718-7
+214,To Have or To Be?,56,5,1976,978-1-772-14469-7
+215,Chronicle of a Death Foretold,65,1,1981,978-0-396-97226-6
+216,The 8th Habit,152,9,2004,978-0-16-693238-4
+217,Crime and Punishment,64,1,1866,978-0-92-194191-0
+218,The Discovery of India,82,2,1946,978-93-58-76069-9
+219,Nicomachean Ethics,19,3,2004,978-1-311-59130-2
+220,Harry Potter and the Philosopher's Stone,76,14,1997,978-0-70-040546-6
+221,Thoughts on Linguistic States,23,8,1955,978-93-99-76346-8
+222,The Hobbit,77,14,1937,978-0-269-17392-9
+223,The Leader Who Had No Title,138,9,2010,978-0-119-16338-4
+224,Human Compatible,155,10,2019,978-0-96-546033-0
+225,The Hitchhiker's Guide to the Galaxy,48,13,1979,978-0-14-765070-2
+226,Listening to Grasshoppers,21,8,2009,978-0-715-62400-5
+227,The Eighteenth Brumaire of Louis Bonaparte,92,2,1852,978-0-276-72988-1
+228,Daring Greatly,30,9,2012,978-0-60-505291-8
+229,Antifragile,111,4,2012,978-1-82-079985-5
+230,Eichmann in Jerusalem,70,2,1963,978-0-42-919864-9
+231,The Future of the Mind,109,6,2014,978-1-67-196654-3
+232,Between the Assassinations,18,1,2008,978-0-40-453643-5
+233,The Firm,86,11,1991,978-0-738-98844-3
+234,Americanah,41,1,2013,978-1-51-496397-5
+235,Status Anxiety,7,3,2004,978-1-60-617757-0
+236,Database System Concepts,4,10,1986,978-1-907-70027-9
+237,Time Stops at Shamli,141,1,1989,978-81-23-78595-0
+238,Somanatha,140,2,2004,978-93-30-08313-6
+239,Romeo and Juliet,169,15,1597,978-0-731-35629-4
+240,Modern Operating Systems,16,10,1992,978-0-10-708581-0
+241,The Man-Eater of Malgudi,125,1,1961,978-81-11-30625-9
+242,The Doors of Perception,11,3,1954,978-1-22-656898-7
+243,Satyagraha in South Africa,96,2,1928,978-0-539-95263-6
+244,The Hound of the Baskervilles,20,11,1902,978-0-644-31435-0
+245,Gora,126,1,1910,978-93-73-34324-2
+246,Hegemony or Survival,115,8,2003,978-1-184-67597-0
+247,The Power of Now,51,9,1997,978-0-459-70675-3
+248,Down and Out in Paris and London,67,7,1933,978-1-493-11298-2
+249,I Do What I Do,128,4,2017,978-0-65-451880-9
+250,Love in the Time of Cholera,65,1,1985,978-1-53-635838-4
+251,Empire,112,2,2003,978-0-21-663755-9
+252,Burmese Days,67,1,1934,978-0-196-57951-1
+253,Jude the Obscure,158,1,1895,978-1-43-873706-5
+254,Keep the Aspidistra Flying,67,1,1936,978-0-01-892064-4
+255,Outliers,98,5,2008,978-0-90-261335-5
+256,The Golden Gate,161,1,1986,978-0-170-83641-8
+257,The Pilgrimage,120,1,1987,978-0-51-487592-9
+258,Mahashweta,156,1,2007,978-93-67-43744-5
+259,The Story of Philosophy,167,3,1926,978-0-36-726610-3
+260,On the Genealogy of Morality,63,3,1887,978-0-42-451667-7
+261,The Will to Meaning,162,5,1969,978-1-692-07328-2
+262,The English Teacher,125,1,1945,978-93-82-82820-4
+263,The Adventures of Sherlock Holmes,20,11,1892,978-1-307-24665-0
+264,Identity and Violence,12,21,2006,978-1-881-60501-0
+265,Making Globalization Work,91,4,2006,978-0-532-83874-6
+266,Poverty and Famines,12,4,1981,978-1-295-92202-4
+267,The Light We Carry,108,7,2022,978-0-735-54148-1
+268,"Gandhi: The Man, His People and the Empire",129,7,2006,978-1-056-11601-3
+269,Neither Here Nor There,28,12,1991,978-0-692-90143-4
+270,"Capital, Volume I",92,4,1867,978-1-69-402365-0
+271,Inferno,44,11,2013,978-0-603-58203-5
+272,Groundwork of the Metaphysics of Morals,74,3,1785,978-0-663-55120-0
+273,House of Cards,156,1,2013,978-93-51-91506-5
+274,Gandhi Before India,130,7,2013,978-81-82-34396-2
+275,The Order of Things,107,3,1966,978-0-060-43507-3
+276,The Interpretation of Dreams,147,5,1899,978-1-51-879326-4
+277,Animal Farm,67,1,1945,978-1-79-861065-7
+278,How the Mind Works,154,5,1997,978-0-70-726070-9
+279,MySQL Crash Course,26,10,2005,978-0-41-763851-5
+280,The Da Vinci Code,44,11,2003,978-0-98-855499-3
+281,The Sign of the Four,20,11,1890,978-0-665-29250-7
+282,Kafka on the Shore,71,1,2002,978-0-42-315050-6
+283,The Demon-Haunted World,36,6,1995,978-1-98-829978-5
+284,Economics: The User's Guide,69,4,2014,978-1-60-553823-5
+285,Fault Lines,128,4,2010,978-0-781-27325-1
+286,The Kite Runner,93,1,2003,978-1-70-891076-1
+287,Who Rules the World?,115,8,2016,978-0-147-63348-4
+288,Helgoland,37,6,2020,978-0-75-129310-4
+289,Freakonomics,153,4,2005,978-0-21-097930-3
+290,The Idiot,64,1,1869,978-0-742-20750-9
+291,Purple Hibiscus,41,1,2003,978-0-42-815211-6
+292,Far from the Madding Crowd,158,1,1874,978-0-366-46243-8
+293,The Gene,146,6,2016,978-0-553-95716-7
+294,Why I Am Not a Christian,27,16,1927,978-0-005-40772-1
+295,Introduction to Algorithms,157,10,1990,978-0-39-386208-9
+296,Tess of the d'Urbervilles,158,1,1891,978-0-71-440471-4
+297,The Order of Time,37,6,2017,978-0-782-11896-4
+298,The Feynman Lectures on Physics,134,6,1964,978-0-198-76043-6
+299,A Time to Kill,86,11,1989,978-1-65-451019-0
+300,Computer Networks,16,10,1981,978-0-979-57475-7
+301,Azadi,21,8,2020,978-0-889-39234-2
+302,Meditations,99,3,2002,978-1-74-082823-9
+303,Python Crash Course,55,10,2015,978-0-714-20651-6
+304,Persuasion,80,1,1817,978-0-447-98077-6
+305,On the Origin of Species,38,6,1859,978-0-61-836943-0
+306,The Trial,60,1,1925,978-0-51-664801-9
+307,The Namesake,84,1,2003,978-0-819-85778-1
+308,Adventures of Huckleberry Finn,101,1,1884,978-0-49-022111-6
+309,Pre-Suasion,136,5,2016,978-0-82-546652-6
+310,"I, Robot",75,13,1950,978-0-61-953026-6
+311,"Memories, Dreams, Reflections",35,7,1962,978-0-05-199091-8
+312,Apology,123,3,1997,978-0-65-443215-0
+313,Shame,143,1,1983,978-0-20-125271-2
+314,Malgudi Days,125,1,1982,978-81-38-98815-5
+315,The Obstacle Is the Way,142,9,2014,978-0-094-32672-9
+316,Gently Falls the Bakula,156,1,2008,978-0-455-98908-2
+317,Digital Minimalism,34,9,2019,978-1-084-92961-6
+318,Man and His Symbols,35,5,1964,978-1-409-09334-3
+319,The Simpsons and Their Mathematical Secrets,149,20,2013,978-1-940-03794-3
+320,The ABC Murders,5,11,1936,978-1-94-107356-8
+321,The Financial Expert,125,1,1952,978-93-53-02044-6
+322,The Emperor of All Maladies,146,6,2010,978-0-62-097556-8
+323,Ignited Minds,1,9,2002,978-81-30-68472-7
+324,Norwegian Wood,71,1,1987,978-0-182-21118-0
+325,The Psychopathology of Everyday Life,147,5,1901,978-1-811-33550-5
+326,Ego Is the Enemy,142,9,2016,978-1-29-973574-3
+327,The Shadow Lines,14,1,1988,978-0-464-78743-3
+328,Seven Brief Lessons on Physics,37,6,2014,978-0-49-923614-2
+329,The Righteous Mind,90,5,2012,978-1-02-720272-1
+330,The Argumentative Indian,12,2,2005,978-1-270-61755-6
+331,Demons,64,1,1872,978-1-886-91219-9
+332,The 3 Mistakes of My Life,40,1,2008,978-81-87-32161-3
+333,Resurrection,95,1,1899,978-1-95-985990-1
+334,Critique of Pure Reason,74,3,1781,978-1-68-354864-5
+335,A Fine Balance,139,1,1995,978-0-21-389057-5
+336,Toward a Psychology of Being,3,5,1962,978-0-204-27270-0
+337,Leonardo da Vinci,164,7,2017,978-0-14-714373-0
+338,The Selfish Gene,133,6,1976,978-0-46-541369-0
+339,On Liberty,89,3,1859,978-1-296-44909-4
+340,For Whom the Bell Tolls,57,1,1940,978-0-204-01154-5
+341,The Dragons of Eden,36,6,1977,978-0-994-63600-3
+342,Musicophilia,116,6,2007,978-0-520-94838-9
+343,Blink,98,5,2005,978-0-853-68050-5
+344,The Room on the Roof,141,1,1956,978-93-94-81379-3
+345,The Last Mughal,168,2,2006,978-0-03-661223-1
+346,The Brothers Karamazov,64,1,1880,978-0-74-581558-9
+347,Mom & Me & Mom,104,7,2013,978-1-83-466572-6
+348,The Effective Executive,121,19,1967,978-1-406-60853-3
+349,The Republic,123,3,2003,978-0-81-498595-3
+350,Justice,106,3,2009,978-0-99-793988-0
+351,Utilitarianism,89,3,1861,978-1-56-047418-0
+352,An Autobiography,82,7,1936,978-93-78-77092-0
+353,The Man Who Mistook His Wife for a Hat,116,6,1985,978-0-135-46441-0
+354,Bleak House,39,1,1853,978-0-977-63280-0
+355,Relativity: The Special and the General Theory,10,6,1916,978-0-66-195106-4
+356,Discourses on Livy,113,8,1531,978-0-57-146440-1
+357,A Confession,95,3,1882,978-0-760-07862-4
+358,India's Struggle for Independence,29,2,1988,978-81-69-11356-4
+359,The Great Indian Novel,145,1,1989,978-81-14-35786-9
+360,Globalization and Its Discontents,91,4,2002,978-1-234-41451-1
+361,Hyperspace,109,6,1994,978-0-72-203274-9
+362,The Consolations of Philosophy,7,3,2000,978-0-099-80077-4
+363,The Human Condition,70,3,1958,978-0-55-481233-5
+364,Letters from a Stoic,144,3,1969,978-0-050-30106-7
+365,The Home and the World,126,1,1916,978-93-66-69816-8
+366,Annihilation of Caste,23,8,1936,978-1-67-175903-9
+367,Sharp Objects,68,11,2006,978-0-41-641736-4
+368,The Voyage of the Beagle,38,12,1839,978-0-43-712085-4
+369,The Castle,60,1,1926,978-0-307-41552-3
+370,So Good They Can't Ignore You,34,9,2012,978-1-191-40216-3
+371,Designing Data-Intensive Applications,102,10,2017,978-1-70-834042-1
+372,Existentialism Is a Humanism,83,3,1946,978-0-699-77833-6
+373,Thus Spoke Zarathustra,63,3,1883,978-0-743-37004-2
+374,"Truth, Love and a Little Malice",94,7,2002,978-93-07-08534-7
+375,One Night @ the Call Center,40,1,2005,978-81-03-13077-0
+376,Notes from a Small Island,28,12,1995,978-0-889-46091-1
+377,Oliver Twist,39,1,1838,978-1-775-35607-3
+378,The Murder at the Vicarage,5,11,1930,978-0-693-24330-4
+379,Identity,58,8,2018,978-0-529-15876-5
+380,The Price of Inequality,91,4,2012,978-0-36-108198-6
+381,Enchiridion,53,3,1983,978-0-919-50608-4
+382,The Age of Capital,54,2,1975,978-1-87-094009-2
+383,A Farewell to Arms,57,1,1929,978-0-88-222415-2
+384,Enlightenment Now,154,2,2018,978-0-096-57017-5
+385,Death on the Nile,5,11,1937,978-1-81-586060-7
+386,The Moor's Last Sigh,143,1,1995,978-1-124-17407-5
+387,Python for Data Analysis,165,10,2011,978-0-18-931016-9
+388,Hind Swaraj,96,8,1909,978-81-02-03597-7
+389,White Mughals,168,2,2002,978-0-96-826852-0
+390,India Since Independence,29,2,1999,978-0-636-10686-4
+391,"Surely You're Joking, Mr. Feynman!",134,6,1985,978-1-250-87553-2
+392,Dune,59,13,1965,978-0-87-522709-2
+393,You Can't Be Neutral on a Moving Train,73,7,1994,978-0-48-693540-9
+394,What the Dog Saw,98,5,2009,978-0-296-98158-0
+395,What Is History?,49,2,1961,978-1-47-458434-0
+396,The Age of Empire,54,2,1987,978-0-53-042172-8
+397,The Checklist Manifesto,22,23,2009,978-0-784-59342-4
+398,Fooled by Randomness,111,4,2001,978-1-528-64007-7
+399,"Guns, Germs, and Steel",81,2,1997,978-0-66-994893-6
+400,City of Djinns,168,12,1993,978-1-28-137704-3
+401,Being and Nothingness,83,3,1943,978-0-764-95790-1
+402,Godaan,124,1,1936,978-0-261-63701-6
+403,The Night Train at Deoli,141,1,1988,978-0-308-07214-5
+404,Clear Light of Day,17,1,1980,978-0-02-540332-1
+405,The Problems of Philosophy,27,3,1912,978-1-87-011547-6
+406,The Pragmatic Programmer,15,10,1999,978-0-09-056538-2
+407,We Are Displaced,97,7,2019,978-0-178-26992-8
+408,A History of Western Philosophy,27,3,1945,978-0-454-63254-5
+409,"Fasting, Feasting",17,1,1999,978-1-74-879948-7
+410,Deep Work,34,9,2016,978-1-12-923202-2
+411,A History of the English-Speaking Peoples,170,2,1956,978-1-30-645864-1
+412,Cosmos,36,6,1980,978-1-235-87617-2
+413,Midnight's Children,143,1,1981,978-0-19-406932-8
+414,On China,72,8,2011,978-1-78-843323-5
+415,The Mythical Man-Month,61,10,1975,978-0-133-13604-3
+416,A History of the Sikhs,94,2,1963,978-81-98-72759-6
+417,In Xanadu,168,12,1989,978-0-98-767754-9
+418,The Song of the Cell,146,6,2022,978-0-48-531716-9
+419,Becoming,108,7,2018,978-1-098-15157-7
+420,Pax Indica,145,8,2012,978-0-770-33619-6
+421,Learned Optimism,103,5,1990,978-1-24-084018-2
+422,The Bhagavad Gita,52,16,1985,978-0-892-28807-6
+423,The Art of Living,53,3,1994,978-1-20-954601-8
+424,Sense and Sensibility,80,1,1811,978-0-794-26815-2
+425,Half of a Yellow Sun,41,1,2006,978-0-150-69071-9
+426,Rain in the Mountains,141,12,1993,978-81-53-78615-6
+427,Unaccustomed Earth,84,1,2008,978-1-85-511720-4
+428,Krakatoa,150,17,2003,978-1-31-415641-6
+429,A Brief History of Time,151,6,1988,978-0-728-14458-3
+430,Freefall,91,4,2010,978-1-283-88723-6
+431,QED,134,6,1985,978-1-847-75893-4
+432,Clean Code,135,10,2008,978-0-915-73540-2
+433,"The Lion, the Witch and the Wardrobe",33,14,1950,978-0-70-190309-1
+434,Silent Spring,127,18,1962,978-0-618-27220-4
+435,Makers of Modern India,130,2,2010,978-0-40-079590-4
+436,The Old Man and the Sea,57,1,1952,978-0-165-40401-1
+437,How to Stop Worrying and Start Living,42,9,1948,978-0-445-40910-1
+438,Hamlet,169,15,1603,978-0-825-03394-0
+439,Einstein: His Life and Universe,164,7,2007,978-1-932-97949-7
+440,Clean Architecture,135,10,2017,978-1-208-98204-6
+441,Stillness Is the Key,142,9,2019,978-0-278-38851-2
+442,Untouchable,110,1,1935,978-81-24-11974-7
+443,Sea of Poppies,14,1,2008,978-0-26-781341-4
+444,The Grand Design,151,6,2010,978-1-58-725071-2
+445,The Big Switch,114,10,2008,978-0-810-53522-0
+446,Emotional Intelligence,45,5,1995,978-0-539-42380-8
+447,Prisoners of Geography,160,17,2015,978-0-87-964225-9
+448,"The General Theory of Employment, Interest and Money",87,4,1936,978-0-46-142486-7
+449,Early India,140,2,2002,978-1-896-18887-4
+450,Noise,46,5,2021,978-0-75-140369-5
+451,The Guide,125,1,1958,978-0-560-19029-8
+452,The Mill on the Floss,66,1,1860,978-0-85-626835-9
+453,A Tale of Two Cities,39,1,1859,978-0-78-195212-5
+454,Why Nations Fail,47,4,2012,978-0-66-221708-4
+455,Foundation,75,13,1951,978-0-02-128228-9
+456,Artificial Intelligence: A Modern Approach,155,10,1995,978-1-805-06099-4
+457,A Flight of Pigeons,141,1,1980,978-93-69-50105-2
+458,The Pelican Brief,86,11,1992,978-1-60-400712-1
+459,The Singularity Is Near,132,10,2005,978-0-087-15371-4
+460,Jerusalem: The Biography,148,2,2011,978-0-70-910874-0
+461,Feminism Is for Everybody,172,21,2000,978-1-09-471889-7
+462,Madness and Civilization,107,3,1961,978-0-112-85910-9
+463,Revolution 2020,40,1,2011,978-81-11-30948-9
+464,Symposium,123,3,1999,978-1-095-72671-6
+465,Pale Blue Dot,36,6,1994,978-0-593-52282-0
+466,My Journey,1,7,2013,978-81-47-12101-7
+467,1Q84,71,1,2009,978-1-861-79837-4
+468,Chokher Bali,126,1,1903,978-93-12-46592-9
+469,The Innocents Abroad,101,12,1869,978-0-972-86350-6
+470,Flourish,103,5,2011,978-1-345-76867-1
+471,Northanger Abbey,80,1,1817,978-0-76-494374-4
+472,Murder on the Orient Express,5,11,1934,978-0-17-515101-1
+473,Brave New World,11,1,1932,978-1-502-40932-4
+474,Moneyball,105,4,2003,978-0-828-55376-6
+475,The World as I See It,10,6,1934,978-0-54-379647-9
+476,The 4-Hour Workweek,159,9,2007,978-1-21-903906-7
+477,Butter Chicken in Ludhiana,117,12,1995,978-1-269-05917-6
+478,Nine Lives,168,16,2009,978-0-859-45843-6
+479,Man's Search for Meaning,162,5,1946,978-0-688-22547-6
+480,The Age of Extremes,54,2,1994,978-1-227-60174-4
+481,A New Earth,51,9,2005,978-0-987-30581-7
+482,The Constitution of Liberty,62,8,1960,978-1-200-43412-3
+483,Until the End of Time,31,6,2020,978-0-12-019248-9
+484,Hard Times,39,1,1854,978-1-591-88577-1
+485,The Alchemist,120,1,1988,978-0-82-565892-1
+486,The Murder of Roger Ackroyd,5,11,1926,978-1-11-679675-9
+487,23 Things They Don't Tell You About Capitalism,69,4,2010,978-0-849-10943-0
+488,Half-Lion,163,7,2016,978-0-206-79014-1
+489,Atomic Habits,78,9,2018,978-0-424-63418-0
+490,The Great Derangement,14,18,2016,978-0-64-212315-2
+491,The Prince,113,8,1532,978-0-72-695821-2
+492,Escape from Freedom,56,5,1941,978-1-05-340700-8
+493,Patel: A Life,129,7,1990,978-0-12-640916-1
+494,From the Ruins of Empire,117,2,2012,978-0-62-138193-1
+495,Understanding Power,115,8,2002,978-0-19-109321-0
+496,East of Eden,88,1,1952,978-0-28-362692-0
+497,The 5 AM Club,138,9,2018,978-1-642-55720-6
+498,Genius,79,7,1992,978-0-496-98316-2
+499,The Black Swan,111,4,2007,978-1-22-081316-8
+500,The Third Pillar,128,4,2019,978-0-621-83764-3

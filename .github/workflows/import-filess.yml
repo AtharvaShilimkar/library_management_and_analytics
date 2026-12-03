@@ -1,0 +1,38 @@
+name: Import library into Filess
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Check the connection or initialize an empty database
+        type: choice
+        required: true
+        default: check
+        options:
+          - check
+          - import
+permissions:
+  contents: read
+concurrency:
+  group: filess-library-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure MySQL client is available
+        run: |
+          if ! command -v mysql >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y mysql-client
+          fi
+      - name: Run selected database task
+        env:
+          FILESS_MODE: ${{ inputs.mode }}
+          MYSQL_HOST: ${{ secrets.MYSQL_HOST }}
+          MYSQL_PORT: ${{ secrets.MYSQL_PORT }}
+          MYSQL_USER: ${{ secrets.MYSQL_USER }}
+          MYSQL_PWD: ${{ secrets.MYSQL_PASSWORD }}
+          MYSQL_DATABASE: ${{ secrets.MYSQL_DATABASE }}
+        run: python3 scripts/import_filess.py
