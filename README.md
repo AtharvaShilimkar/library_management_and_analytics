@@ -1,8 +1,17 @@
 # Library Management & Analytics System
 
-A production-style **MySQL + Python + Streamlit** library management and analytics application built to demonstrate relational database design, advanced SQL, transactional workflows, business analytics, cloud deployment, and interactive dashboard development.
+A cloud-hosted library management and analytics application built using **Python, MySQL, and Streamlit**, combining relational database design, advanced SQL, transactional workflows, and interactive dashboards.
 
-[Set up the Filess.io demo](#deployment)
+The system manages **500 books, 1,671 physical copies, 400 members, and 7,969 borrowing transactions** across seven relational tables, providing insights into borrowing patterns, inventory utilization, member activity, and fine management.
+
+## Live Demo & Source Code
+
+- **[Live Demo](https://librarymanagementandanalytics-xruxf8eamnymgvageregqz.streamlit.app/)**
+- **[GitHub Repository](https://github.com/AtharvaShilimkar/library_management_and_analytics)**
+
+**Tech Stack:** Python | MySQL | Streamlit | Pandas | Filess.io | GitHub Actions
+
+---
 
 ## Overview
 
