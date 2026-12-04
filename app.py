@@ -141,6 +141,11 @@ section[data-testid="stSidebar"] [data-testid="stButton"] button > div { justify
     [data-testid="stAlert"],[data-testid="stToast"] { border-radius:12px; color:var(--ink); }
     [data-testid="stToast"] { max-width:calc(100vw - 32px); }
     [data-testid="stAlert"] p { color:var(--ink); }
+    /* Dashboard values stay on one line; grid rows share a common height. */
+    .dashboard-kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-auto-rows:1fr; gap:16px; margin-bottom:32px; }
+    .dashboard-kpis .kpi-value { white-space:nowrap; overflow-wrap:normal; font-size:clamp(26px,2.6vw,36px); }
+    @media(max-width:1200px) { .dashboard-kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:640px) { .dashboard-kpis { grid-template-columns:1fr; } }
     /* Responsive layout */
     @media(max-width:1100px) { .block-container { padding:4.5rem 1.5rem 2rem; } .catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:640px) { .block-container { padding:4.5rem 1rem 2rem; } .catalog-grid { grid-template-columns:1fr; } [data-testid="stHorizontalBlock"] { flex-wrap:wrap; } [data-testid="stHorizontalBlock"]>[data-testid="stColumn"] { min-width:100% !important; } }
@@ -553,21 +558,14 @@ if page == "Overview":
         ("Loans", f"{int(summary.loans):,}", "All-time circulation", ""),
         ("Available", f"{int(summary.available):,}", "Ready to borrow", "green"),
         ("Overdue", f"{int(summary.overdue):,}", "Needs attention", "red"),
-        ("Fines", f"{int(summary.fines):,}", "Recorded fines", "amber"),
-        ("Fines outstanding", format_rupees(summary.unpaid), "Outstanding balance", "amber"),
+        ("Fine records", f"{int(summary.fines):,}", "Fines issued", "amber"),
+        ("Fines outstanding", format_rupees(round(float(summary.unpaid))).rsplit(".", 1)[0], "Outstanding balance", "amber"),
     ]
 
-    for start in (0, 4):
-        cols = st.columns(4, gap="small")
-
-        for col, item in zip(cols, cards[start:start + 4]):
-            with col:
-                st.markdown(
-                    kpi_card(*item),
-                    unsafe_allow_html=True
-                )
-
-        st.write("")
+    st.markdown(
+        '<div class="dashboard-kpis">' + "".join(kpi_card(*item).strip() for item in cards) + "</div>",
+        unsafe_allow_html=True,
+    )
 
     left, right = st.columns(
         [1.25, 1],
