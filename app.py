@@ -5,7 +5,6 @@ from pathlib import Path
 from datetime import date, timedelta
 
 import mysql.connector
-import mysql.connector.pooling
 import pandas as pd
 import streamlit as st
 
@@ -246,8 +245,7 @@ def db_config():
     return config
 
 
-@st.cache_resource
-def get_db_pool():
+def get_db_connection():
     config = db_config()
 
     ca_cert = config.pop("_ca_cert", None)
@@ -265,17 +263,9 @@ def get_db_pool():
 
         config["ssl_ca"] = str(cert_path)
 
-    # Hosted connection identifiers can exceed Connector's generated-name limit.
-    return mysql.connector.pooling.MySQLConnectionPool(
-        pool_name="library_os",
-        pool_size=8,
-        pool_reset_session=True,
-        **config,
-    )
-
-
-def get_db_connection():
-    return get_db_pool().get_connection()
+    # Open one connection per operation and close it in the caller's finally block.
+    # Hosted accounts can have connection quotas lower than a preallocated pool.
+    return mysql.connector.connect(**config)
 
 
 @st.cache_data(ttl=30, show_spinner=False)
@@ -294,9 +284,10 @@ def query(sql, params=None):
 
 def execute_transaction(work):
     conn = get_db_connection()
-    cur = conn.cursor()
+    cur = None
 
     try:
+        cur = conn.cursor()
         conn.start_transaction()
         result = work(cur)
         conn.commit()
@@ -308,8 +299,11 @@ def execute_transaction(work):
         raise
 
     finally:
-        cur.close()
-        conn.close()
+        try:
+            if cur is not None:
+                cur.close()
+        finally:
+            conn.close()
 
 
 # =============================================================================
@@ -482,17 +476,6 @@ if notification := st.session_state.pop("notification", None):
     st.success(notification)
 
 
-st.sidebar.markdown(
-    """
-    <div class="sidebar-status">
-        <div class="sidebar-status-title">Connected to MySQL</div>
-        <div class="sidebar-status-note">MySQL · Library</div>
-    </div>
-    """,
-    unsafe_allow_html=True
-)
-
-
 # =============================================================================
 # CONNECTION CHECK
 # =============================================================================
@@ -501,8 +484,25 @@ try:
     query("SELECT 1")
 
 except mysql.connector.Error as error:
-    st.error(f"Database connection failed (MySQL error {error.errno}). Check the deployment settings.")
+    st.sidebar.error("Database unavailable")
+    if error.errno in (1226, 1203, 1040):
+        st.error("The database account has reached its connection or resource limit. "
+                 "Close other database clients and retry. If the limit persists, "
+                 "check the provider's resource quota and reset time.")
+    else:
+        st.error(f"Database connection failed (MySQL error {error.errno}). Check the deployment settings.")
     st.stop()
+
+
+st.sidebar.markdown(
+    """
+    <div class="sidebar-status">
+        <div class="sidebar-status-title">Database check passed</div>
+        <div class="sidebar-status-note">MySQL · Library</div>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
 
 
 # =============================================================================
