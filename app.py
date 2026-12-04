@@ -265,7 +265,13 @@ def get_db_pool():
 
         config["ssl_ca"] = str(cert_path)
 
-    return mysql.connector.pooling.MySQLConnectionPool(pool_size=8, pool_reset_session=True, **config)
+    # Hosted connection identifiers can exceed Connector's generated-name limit.
+    return mysql.connector.pooling.MySQLConnectionPool(
+        pool_name="library_os",
+        pool_size=8,
+        pool_reset_session=True,
+        **config,
+    )
 
 
 def get_db_connection():
